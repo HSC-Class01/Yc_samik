@@ -1111,6 +1111,7 @@
       "thstrm_amount": "4550713413",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "2074081465",
+      "frmtrm_amount": "2074081465",
       "ord": "2",
       "currency": "KRW"
     },
@@ -1128,6 +1129,7 @@
       "thstrm_amount": "5088123218",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "1733874234",
+      "frmtrm_amount": "1733874234",
       "ord": "3",
       "currency": "KRW"
     },
@@ -1145,6 +1147,7 @@
       "thstrm_amount": "-444020",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "0",
+      "frmtrm_amount": "0",
       "ord": "8",
       "currency": "KRW"
     },
@@ -1162,6 +1165,7 @@
       "thstrm_amount": "-298259996",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "-349781845",
+      "frmtrm_amount": "-349781845",
       "ord": "9",
       "currency": "KRW"
     },
@@ -1179,6 +1183,7 @@
       "thstrm_amount": "450000",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "0",
+      "frmtrm_amount": "0",
       "ord": "10",
       "currency": "KRW"
     },
@@ -1196,6 +1201,7 @@
       "thstrm_amount": "47718746",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "68781845",
+      "frmtrm_amount": "68781845",
       "ord": "11",
       "currency": "KRW"
     },
@@ -1213,6 +1219,7 @@
       "thstrm_amount": "250091250",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "281000000",
+      "frmtrm_amount": "281000000",
       "ord": "12",
       "currency": "KRW"
     },
@@ -1230,6 +1237,7 @@
       "thstrm_amount": "-1094098344",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "-3881025150",
+      "frmtrm_amount": "-3881025150",
       "ord": "13",
       "currency": "KRW"
     },
@@ -1247,6 +1255,7 @@
       "thstrm_amount": "10000000",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "0",
+      "frmtrm_amount": "0",
       "ord": "14",
       "currency": "KRW"
     },
@@ -1264,6 +1273,7 @@
       "thstrm_amount": "14269693184",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "8457022050",
+      "frmtrm_amount": "8457022050",
       "ord": "15",
       "currency": "KRW"
     },
@@ -1281,6 +1291,7 @@
       "thstrm_amount": "10518227001",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "9780030000",
+      "frmtrm_amount": "9780030000",
       "ord": "16",
       "currency": "KRW"
     },
@@ -1298,6 +1309,7 @@
       "thstrm_amount": "4000000000",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "2000000000",
+      "frmtrm_amount": "2000000000",
       "ord": "17",
       "currency": "KRW"
     },
@@ -1315,6 +1327,7 @@
       "thstrm_amount": "68725809",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "0",
+      "frmtrm_amount": "0",
       "ord": "18",
       "currency": "KRW"
     },
@@ -1332,6 +1345,7 @@
       "thstrm_amount": "1692000",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "1620000",
+      "frmtrm_amount": "1620000",
       "ord": "19",
       "currency": "KRW"
     },
@@ -1349,6 +1363,7 @@
       "thstrm_amount": "765146718",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "556397200",
+      "frmtrm_amount": "556397200",
       "ord": "20",
       "currency": "KRW"
     },
@@ -1366,6 +1381,7 @@
       "thstrm_amount": "1930212165",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "3890599764",
+      "frmtrm_amount": "3890599764",
       "ord": "21",
       "currency": "KRW"
     },
@@ -1383,6 +1399,7 @@
       "thstrm_amount": "-1070916374",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "580354458",
+      "frmtrm_amount": "580354458",
       "ord": "22",
       "currency": "KRW"
     },
@@ -1400,6 +1417,7 @@
       "thstrm_amount": "1457411983",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "1376466859",
+      "frmtrm_amount": "1376466859",
       "ord": "23",
       "currency": "KRW"
     },
@@ -1417,6 +1435,7 @@
       "thstrm_amount": "10452400",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "8924313",
+      "frmtrm_amount": "8924313",
       "ord": "24",
       "currency": "KRW"
     },
@@ -1434,6 +1453,7 @@
       "thstrm_amount": "429042048",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "157677586",
+      "frmtrm_amount": "157677586",
       "ord": "25",
       "currency": "KRW"
     },
@@ -1451,6 +1471,7 @@
       "thstrm_amount": "4341254",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "5203975",
+      "frmtrm_amount": "5203975",
       "ord": "26",
       "currency": "KRW"
     },
@@ -1468,6 +1489,7 @@
       "thstrm_amount": "62564561",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "170365391",
+      "frmtrm_amount": "170365391",
       "ord": "27",
       "currency": "KRW"
     },
@@ -1482,9 +1504,10 @@
       "account_nm": "당기순이익(손실)",
       "account_detail": "-",
       "thstrm_nm": "제 46 기 반기",
-      "thstrm_amount": "716397980",
+      "thstrm_amount": "1904082897",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "967840663",
+      "frmtrm_amount": "1917370304",
       "ord": "28",
       "currency": "KRW"
     },
@@ -1502,6 +1525,7 @@
       "thstrm_amount": "537853825",
       "frmtrm_q_nm": "제 45 기 반기",
       "frmtrm_q_amount": "-340207231",
+      "frmtrm_amount": "-340207231",
       "ord": "29",
       "currency": "KRW"
     },
